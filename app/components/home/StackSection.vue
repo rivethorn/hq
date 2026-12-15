@@ -26,7 +26,7 @@
                 >1</span
               > -->
                             <span class="text-[#8b4c4a] dark:text-[#a96b69]">const</span>
-                            <span class="text-[#5a4a3a] dark:text-[#d4be98]">hassan</span>
+                            <span class="text-[#5a4a3a] dark:text-[#d4be98]">nik</span>
                             <span class="text-[#8b4c4a] dark:text-[#a96b69]">=</span>
                             <span class="text-[#5a4a3a] dark:text-[#d4be98]">{</span>
                         </div>

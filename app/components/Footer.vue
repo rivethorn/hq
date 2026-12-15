@@ -18,7 +18,7 @@
         <template #right>
             <div class="flex items-center gap-3">
                 <span class="text-xs text-muted"
-                    >© {{ new Date().getFullYear() }} Hassan Qasemi</span
+                    >© {{ new Date().getFullYear() }} Nik Qasemi</span
                 >
             </div>
         </template>

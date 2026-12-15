@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useSeoMeta({
-    title: "Hassan Qasemi",
-    ogTitle: "Hassan Qasemi",
+    title: "Nik Qasemi",
+    ogTitle: "Nik Qasemi",
     description:
         "This is where you can read my blogs, thoughts and essays on programming and technology.",
     ogDescription:

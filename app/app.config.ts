@@ -1,6 +1,6 @@
 export default defineAppConfig({
     profile: {
-        email: "hassanak813@outlook.com",
+        email: "nickqasemi@outlook.com",
         pictureDark: "https://avatars.githubusercontent.com/u/117447673?v=4",
         pictureLight: "https://avatars.githubusercontent.com/u/117447673?v=4",
     },

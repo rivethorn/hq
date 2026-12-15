@@ -3,7 +3,7 @@ title: I turned a small script into an app
 tag: Development
 ttr: 5 min read
 description: A small automation script slowly grew into a proper CLI app, and it ended up becoming NUCH — a Nuxt Content helper I actually enjoy using.
-author: Hassan Qasemi
+author: Nik Qasemi
 date: 2025-12-28
 ---
 
@@ -94,6 +94,6 @@ Like most tools, this one exists simply to make my life a little easier.
 
 If it manages to do the same for you, then it’s already done its job.
 
-If you’re a Nuxt developer — or just curious — I’d love to hear your [suggestions](https://github.com/rivethorn/nuch/issues/new) or [general thoughts](mailto:hassanak813@outlook.com) about NUCH.
+If you’re a Nuxt developer — or just curious — I’d love to hear your [suggestions](https://github.com/rivethorn/nuch/issues/new) or [general thoughts](mailto:nickqasemi@outlook.com) about NUCH.
 
 Merry Christmas, and happy holidays 🎄

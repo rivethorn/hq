@@ -1,10 +1,10 @@
 ---
-title: Hassan Qasemi
+title: Nik Qasemi
 description: Software engineer and semi web developer trying to building thoughtful software, useful tools, and calm digital experiences.
 availability: Open to interesting collaborations
 ---
 
-I’m Hassan and this is my corner of the internet, Welcome!
+I’m Nik and this is my corner of the internet, Welcome!
 
 I’m a software engineer and kinda web developer who enjoys building things that feel considered: from programming languages to toolchains, full-fledged websites that run like butter, focused tools, and command-line utilities that get the job done without unnecessary complexity.
 

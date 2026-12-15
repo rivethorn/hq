@@ -4,7 +4,7 @@ date: 2026-02-15
 description: not for performance, but for better flow, simpler analytics, and a smoother developer experience.
 tag: Developer Experience
 ttr: 6 min read
-author: Hassan Qasemi
+author: Nik Qasemi
 ---
 
 For a long time, my blog lived on Cloudflare.

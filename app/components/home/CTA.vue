@@ -25,7 +25,7 @@ const btn: ButtonProps = {
         >
             <template #links>
                 <div class="flex flex-col gap-6">
-                    <InteractiveHoverBtn text="Get in Touch" to="mailto:hassanak813@outlook.com" />
+                    <InteractiveHoverBtn text="Get in Touch" to="mailto:nickqasemi@outlook.com" />
                     <div class="flex justify-evenly">
                         <UButton
                             icon="i-tabler-brand-github"

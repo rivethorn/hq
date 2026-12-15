@@ -18,8 +18,8 @@ export default defineNuxtConfig({
     css: ["~/assets/css/main.css"],
     fonts: { local: {}, google: {} },
     llms: {
-        domain: "https://hassanq.ir",
-        title: "Hassan Qasemi",
+        domain: "https://nikqasemi.ir",
+        title: "Nik Qasemi",
         description:
             "Thoughts and essays on programming and technology, like Vue.JS, Nuxt, and Rust",
     },
@@ -44,7 +44,7 @@ export default defineNuxtConfig({
     },
     app: {
         head: {
-            title: "Hassan Qasemi",
+            title: "Nik Qasemi",
             htmlAttrs: {
                 dir: "ltr",
                 lang: "en_US",

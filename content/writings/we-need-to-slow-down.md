@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Whatever happened to the craft?
 tag: Development
 ttr: 8 min read
-author: Hassan Qasemi
+author: Nik Qasemi
 ---
 
 I am not against AI.

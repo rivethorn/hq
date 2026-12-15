@@ -3,7 +3,7 @@ title: I wanted to use Supabase as the backend for this site
 tag: Development
 ttr: 4 min read
 description: I was wrong
-author: Hassan Qasemi
+author: Nik Qasemi
 date: 2025-12-22
 ---
 

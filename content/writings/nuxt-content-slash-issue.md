@@ -3,7 +3,7 @@ title: How to Fix the Trailing Slash Issue in Nuxt Content
 tag: Development
 ttr: 3 min read
 description: A weird routing issue with Nuxt Content URLs — and a practical fix
-author: Hassan Qasemi
+author: Nik Qasemi
 date: 2025-12-31
 ---
 

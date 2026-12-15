@@ -277,7 +277,7 @@ if (!home.value) {
                             </p>
                         </div>
                         <UButton
-                            to="mailto:hassanak813@outlook.com"
+                            to="mailto:nickqasemi@outlook.com"
                             label="Get in touch"
                             trailing-icon="lucide-arrow-up-right"
                             class="font-bold transition-all hover:-translate-y-0.5 active:translate-y-0.5"

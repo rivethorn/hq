@@ -150,6 +150,6 @@ Nothing clever. That's the compliment.
 
 Like most tools, this one exists because the ecosystem had a hole shaped exactly like my curiosity.
 
-If you're an Odin developer or just curious what deliberate, magic-free API design feels like, I'd love to hear your [suggestions](https://github.com/rivethorn/octodin/issues/new) or [general thoughts](mailto:hassanak813@outlook.com) about OctOdin.
+If you're an Odin developer or just curious what deliberate, magic-free API design feels like, I'd love to hear your [suggestions](https://github.com/rivethorn/octodin/issues/new) or [general thoughts](mailto:nickqasemi@outlook.com) about OctOdin.
 
 Build slowly, and own your stack.
