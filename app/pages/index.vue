@@ -79,7 +79,7 @@ if (!home.value) {
                             size="lg"
                         />
                         <UButton
-                            to="https://github.com/hella-lang"
+                            to="https://github.com/rivethorn/mimir"
                             label="What I'm building now"
                             trailing-icon="lucide-arrow-up-right"
                             class="font-bold transition-all hover:-translate-y-0.5 active:translate-y-0.5"
@@ -109,8 +109,8 @@ if (!home.value) {
                         <aside class="h-fit border-l border-accented pl-5 text-sm text-muted">
                             <p class="mb-3 font-medium text-default">Currently exploring</p>
                             <p>
-                                Rust, My own language, developer tooling, and the small details that
-                                make software feel good.
+                                Rust, developer tooling, and the small details that make software
+                                feel good.
                             </p>
                         </aside>
                     </div>
